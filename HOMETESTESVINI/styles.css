@@ -1,0 +1,64 @@
+* {
+          margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+
+body{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(140deg,rgba(91, 69, 69, 1) 0%, rgba(222, 133, 24, 1) 60%, rgba(237, 221, 83, 1) 100%);
+}
+
+.rodape-page {
+    width: 100vw;
+    height: 100vw;
+    position: relative;
+    flex-direction: column;
+}
+.cabecalho-page {
+    width: 100vw;
+    height: 50px;
+    background-color: rgb(91, 69, 69);
+ display: flex;
+ align-items: center;
+ padding-left: 5px;
+}
+    .name-cabecalho {
+        color: white !important;
+        font-size: 20px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+    }
+    .botoes-menu-cabecalho {
+        width: 40px;
+        height: 40px;
+        left:90%;  
+        background: none;
+    }
+    .botao-menu-cabecalho {
+       position: fixed;
+       right: 20px;
+       top: 17px;
+       background-color: transparent;
+      color: white;
+    border: none;
+    cursor: pointer;
+    }
+    .botao-menu-cabecalho:hover {
+        color: burlywood;
+    }
+    .botao-info-cabecalho {
+        position: fixed;
+        right: 70px;
+        top: 17px;
+        background-color: transparent;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    .botao-info-cabecalho:hover {
+        color: burlywood;
+    }
+    
+  
